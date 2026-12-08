@@ -1,0 +1,30 @@
+name: Solicitare funcționalitate
+description: O funcționalitate nouă sau o îmbunătățire.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problema
+    attributes:
+      label: Ce problemă rezolvă
+    validations:
+      required: true
+  - type: textarea
+    id: solutie
+    attributes:
+      label: Soluția propusă
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact asupra afacerii (vânzări, timp economisit, clienți)
+  - type: dropdown
+    id: prioritate
+    attributes:
+      label: Prioritate
+      options: ["P0 — Critic", "P1 — Ridicat", "P2 — Mediu", "P3 — Redus"]
+    validations:
+      required: true
+  - type: textarea
+    id: criterii
+    attributes:
+      label: Criterii de finalizare
+      placeholder: "- [ ] ..."

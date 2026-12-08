@@ -1,0 +1,32 @@
+name: Raportare eroare
+description: O funcționalitate nu merge cum trebuie.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: descriere
+    attributes:
+      label: Ce se întâmplă
+    validations:
+      required: true
+  - type: textarea
+    id: asteptat
+    attributes:
+      label: Ce ar trebui să se întâmple
+    validations:
+      required: true
+  - type: textarea
+    id: pasi
+    attributes:
+      label: Pași de reproducere
+      placeholder: "1. ...\n2. ..."
+  - type: dropdown
+    id: prioritate
+    attributes:
+      label: Prioritate
+      options: ["P0 — Critic", "P1 — Ridicat", "P2 — Mediu", "P3 — Redus"]
+    validations:
+      required: true
+  - type: textarea
+    id: mediu
+    attributes:
+      label: Unde apare (pagină, browser, dispozitiv)
